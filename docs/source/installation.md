@@ -11,7 +11,7 @@ their exact versions. Both files are the same for macOS, Linux and Windows, so e
 in the course works in an identical environment.
 
 **The short version** if you know your way around uv: clone
-[dl_intro](https://github.com/janosg/dl_intro), run `uv sync` inside it and start
+[dl-course-intro](https://github.com/janosg/dl-course-intro), run `uv sync` inside it and start
 notebooks with `uv run jupyter lab`.
 
 ## Install uv
@@ -45,13 +45,13 @@ get them is to clone the repository. You then also have all exercise notebooks o
 computer.
 
 ```bash
-git clone https://github.com/janosg/dl_intro.git
-cd dl_intro
+git clone https://github.com/janosg/dl-course-intro.git
+cd dl-course-intro
 ```
 
 If you do not want to clone the repository, download
-[pyproject.toml](https://raw.githubusercontent.com/janosg/dl_intro/main/pyproject.toml)
-and [uv.lock](https://raw.githubusercontent.com/janosg/dl_intro/main/uv.lock) into an
+[pyproject.toml](https://raw.githubusercontent.com/janosg/dl-course-intro/main/pyproject.toml)
+and [uv.lock](https://raw.githubusercontent.com/janosg/dl-course-intro/main/uv.lock) into an
 empty folder of your choice and open a terminal in that folder.
 
 ## Create the environment
@@ -80,7 +80,7 @@ uv run jupyter lab
 
 `uv run` executes a command inside the environment. You never have to activate anything.
 Jupyter opens in your browser and lets you open notebooks or create new ones. Notebooks
-you download from this web page should be saved inside the `dl_intro` folder or a
+you download from this web page should be saved inside the `dl-course-intro` folder or a
 subfolder of it. The terminal has to stay open while you work.
 
 Some alternatives:

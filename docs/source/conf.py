@@ -67,7 +67,7 @@ nbsphinx_prolog = r"""
     .. nbinfo::
 
         Download the notebook :download:`here
-        <https://nbviewer.jupyter.org/github/janosg/dl_intro/blob/main/{{ docname }}>`
+        <https://nbviewer.jupyter.org/github/janosg/dl-course-intro/blob/main/{{ docname }}>`
 """
 
 
